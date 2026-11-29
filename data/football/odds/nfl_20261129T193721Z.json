@@ -1,0 +1,2362 @@
+{
+ "_capture_role_note": "scheduled: written by the capture job into the model's evidence trail; grade_football.py may book the record against it. research: a deliberate ad-hoc pull (e.g. the D.J. Mercer Spotlight). No model reads it.",
+ "_identity_note": "canonical: away/home are teams.py franchise keys, verified, unresolvable names aborted the run. verbatim: away/home are the API's own strings and NO canonical key is claimed - sufficient for price capture and the selection rule, NOT sufficient for grading, which needs a results join.",
+ "_tier_note": "Tier A: first-party pull, stamped with the UTC moment WE received it. Eligible for CLV precisely because that timestamp exists.",
+ "capture_role": "scheduled",
+ "captured_utc": "2026-11-29T19:37:21Z",
+ "credits": {
+  "http_status": 200,
+  "last_call_cost": 1,
+  "markets": "h2h",
+  "read_utc": "2026-11-29T19:37:21Z",
+  "regions": "us",
+  "remaining": 19778,
+  "source": "football_fetch_odds:nfl",
+  "used": 222
+ },
+ "events": [
+  {
+   "away": "ATL",
+   "away_raw": "Atlanta Falcons",
+   "books": [
+    {
+     "book": "draftkings",
+     "last_update": "2026-11-29T19:35:13Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:13Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Atlanta Falcons",
+        "point": null,
+        "price": 421
+       },
+       {
+        "name": "Minnesota Vikings",
+        "point": null,
+        "price": -670
+       }
+      ]
+     }
+    },
+    {
+     "book": "williamhill_us",
+     "last_update": "2026-11-29T19:36:20Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:20Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Atlanta Falcons",
+        "point": null,
+        "price": 425
+       },
+       {
+        "name": "Minnesota Vikings",
+        "point": null,
+        "price": -750
+       }
+      ]
+     }
+    },
+    {
+     "book": "fanduel",
+     "last_update": "2026-11-29T19:36:50Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:50Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Atlanta Falcons",
+        "point": null,
+        "price": 440
+       },
+       {
+        "name": "Minnesota Vikings",
+        "point": null,
+        "price": -700
+       }
+      ]
+     }
+    },
+    {
+     "book": "betrivers",
+     "last_update": "2026-11-29T19:36:52Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:52Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Atlanta Falcons",
+        "point": null,
+        "price": 360
+       },
+       {
+        "name": "Minnesota Vikings",
+        "point": null,
+        "price": -530
+       }
+      ]
+     }
+    },
+    {
+     "book": "betmgm",
+     "last_update": "2026-11-29T19:35:43Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:43Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Atlanta Falcons",
+        "point": null,
+        "price": 525
+       },
+       {
+        "name": "Minnesota Vikings",
+        "point": null,
+        "price": -700
+       }
+      ]
+     }
+    },
+    {
+     "book": "bovada",
+     "last_update": "2026-11-29T19:33:05Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:33:05Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Atlanta Falcons",
+        "point": null,
+        "price": 375
+       },
+       {
+        "name": "Minnesota Vikings",
+        "point": null,
+        "price": -600
+       }
+      ]
+     }
+    },
+    {
+     "book": "mybookieag",
+     "last_update": "2026-11-29T19:36:19Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:19Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Atlanta Falcons",
+        "point": null,
+        "price": 395
+       },
+       {
+        "name": "Minnesota Vikings",
+        "point": null,
+        "price": -714
+       }
+      ]
+     }
+    },
+    {
+     "book": "fanatics",
+     "last_update": "2026-11-29T19:36:54Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:54Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Atlanta Falcons",
+        "point": null,
+        "price": 440
+       },
+       {
+        "name": "Minnesota Vikings",
+        "point": null,
+        "price": -700
+       }
+      ]
+     }
+    }
+   ],
+   "commence_time": "2026-11-29T18:02:28Z",
+   "home": "MIN",
+   "home_raw": "Minnesota Vikings",
+   "n_books": 8,
+   "odds_api_event_id": "6a05021bdb6bab24b9bb381ffff10f0c"
+  },
+  {
+   "away": "NO",
+   "away_raw": "New Orleans Saints",
+   "books": [
+    {
+     "book": "draftkings",
+     "last_update": "2026-11-29T19:35:13Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:13Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Cincinnati Bengals",
+        "point": null,
+        "price": -1000
+       },
+       {
+        "name": "New Orleans Saints",
+        "point": null,
+        "price": 570
+       }
+      ]
+     }
+    },
+    {
+     "book": "williamhill_us",
+     "last_update": "2026-11-29T19:36:20Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:20Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Cincinnati Bengals",
+        "point": null,
+        "price": -1200
+       },
+       {
+        "name": "New Orleans Saints",
+        "point": null,
+        "price": 575
+       }
+      ]
+     }
+    },
+    {
+     "book": "fanduel",
+     "last_update": "2026-11-29T19:36:50Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:50Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Cincinnati Bengals",
+        "point": null,
+        "price": -1200
+       },
+       {
+        "name": "New Orleans Saints",
+        "point": null,
+        "price": 630
+       }
+      ]
+     }
+    },
+    {
+     "book": "betrivers",
+     "last_update": "2026-11-29T19:36:52Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:52Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Cincinnati Bengals",
+        "point": null,
+        "price": -1430
+       },
+       {
+        "name": "New Orleans Saints",
+        "point": null,
+        "price": 650
+       }
+      ]
+     }
+    },
+    {
+     "book": "betmgm",
+     "last_update": "2026-11-29T19:35:43Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:43Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Cincinnati Bengals",
+        "point": null,
+        "price": -1100
+       },
+       {
+        "name": "New Orleans Saints",
+        "point": null,
+        "price": 775
+       }
+      ]
+     }
+    },
+    {
+     "book": "bovada",
+     "last_update": "2026-11-29T19:33:05Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:33:05Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Cincinnati Bengals",
+        "point": null,
+        "price": -1000
+       },
+       {
+        "name": "New Orleans Saints",
+        "point": null,
+        "price": 550
+       }
+      ]
+     }
+    },
+    {
+     "book": "mybookieag",
+     "last_update": "2026-11-29T19:36:19Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:19Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Cincinnati Bengals",
+        "point": null,
+        "price": -1111
+       },
+       {
+        "name": "New Orleans Saints",
+        "point": null,
+        "price": 525
+       }
+      ]
+     }
+    },
+    {
+     "book": "fanatics",
+     "last_update": "2026-11-29T19:36:54Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:54Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Cincinnati Bengals",
+        "point": null,
+        "price": -1000
+       },
+       {
+        "name": "New Orleans Saints",
+        "point": null,
+        "price": 575
+       }
+      ]
+     }
+    }
+   ],
+   "commence_time": "2026-11-29T18:02:36Z",
+   "home": "CIN",
+   "home_raw": "Cincinnati Bengals",
+   "n_books": 8,
+   "odds_api_event_id": "f7d3ae7a8fe2438cef7d7d7bc67e31db"
+  },
+  {
+   "away": "TEN",
+   "away_raw": "Tennessee Titans",
+   "books": [
+    {
+     "book": "williamhill_us",
+     "last_update": "2026-11-29T19:36:20Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:20Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Jacksonville Jaguars",
+        "point": null,
+        "price": -10000
+       },
+       {
+        "name": "Tennessee Titans",
+        "point": null,
+        "price": 1400
+       }
+      ]
+     }
+    }
+   ],
+   "commence_time": "2026-11-29T18:02:42Z",
+   "home": "JAX",
+   "home_raw": "Jacksonville Jaguars",
+   "n_books": 1,
+   "odds_api_event_id": "81a8fee5b649a3ad5ad59e9528f2f376"
+  },
+  {
+   "away": "NYJ",
+   "away_raw": "New York Jets",
+   "books": [
+    {
+     "book": "draftkings",
+     "last_update": "2026-11-29T19:35:13Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:13Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Miami Dolphins",
+        "point": null,
+        "price": 1460
+       },
+       {
+        "name": "New York Jets",
+        "point": null,
+        "price": -7800
+       }
+      ]
+     }
+    },
+    {
+     "book": "williamhill_us",
+     "last_update": "2026-11-29T19:36:20Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:20Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Miami Dolphins",
+        "point": null,
+        "price": 1100
+       },
+       {
+        "name": "New York Jets",
+        "point": null,
+        "price": -5000
+       }
+      ]
+     }
+    },
+    {
+     "book": "fanduel",
+     "last_update": "2026-11-29T19:36:50Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:50Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Miami Dolphins",
+        "point": null,
+        "price": 1200
+       },
+       {
+        "name": "New York Jets",
+        "point": null,
+        "price": -4500
+       }
+      ]
+     }
+    },
+    {
+     "book": "betmgm",
+     "last_update": "2026-11-29T19:35:43Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:43Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Miami Dolphins",
+        "point": null,
+        "price": 1550
+       },
+       {
+        "name": "New York Jets",
+        "point": null,
+        "price": -5000
+       }
+      ]
+     }
+    },
+    {
+     "book": "bovada",
+     "last_update": "2026-11-29T19:30:51Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:30:51Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Miami Dolphins",
+        "point": null,
+        "price": 800
+       },
+       {
+        "name": "New York Jets",
+        "point": null,
+        "price": -1800
+       }
+      ]
+     }
+    },
+    {
+     "book": "mybookieag",
+     "last_update": "2026-11-29T19:29:38Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:29:38Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Miami Dolphins",
+        "point": null,
+        "price": 550
+       },
+       {
+        "name": "New York Jets",
+        "point": null,
+        "price": -1000
+       }
+      ]
+     }
+    },
+    {
+     "book": "fanatics",
+     "last_update": "2026-11-29T19:36:54Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:54Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Miami Dolphins",
+        "point": null,
+        "price": 1200
+       },
+       {
+        "name": "New York Jets",
+        "point": null,
+        "price": -2800
+       }
+      ]
+     }
+    }
+   ],
+   "commence_time": "2026-11-29T18:02:45Z",
+   "home": "MIA",
+   "home_raw": "Miami Dolphins",
+   "n_books": 7,
+   "odds_api_event_id": "5ea0e3ea5944b0ad5169f21c0787b331"
+  },
+  {
+   "away": "BAL",
+   "away_raw": "Baltimore Ravens",
+   "books": [
+    {
+     "book": "draftkings",
+     "last_update": "2026-11-29T19:35:13Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:13Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Baltimore Ravens",
+        "point": null,
+        "price": -193
+       },
+       {
+        "name": "Houston Texans",
+        "point": null,
+        "price": 144
+       }
+      ]
+     }
+    },
+    {
+     "book": "williamhill_us",
+     "last_update": "2026-11-29T19:36:20Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:20Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Baltimore Ravens",
+        "point": null,
+        "price": -182
+       },
+       {
+        "name": "Houston Texans",
+        "point": null,
+        "price": 140
+       }
+      ]
+     }
+    },
+    {
+     "book": "fanduel",
+     "last_update": "2026-11-29T19:36:50Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:50Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Baltimore Ravens",
+        "point": null,
+        "price": -178
+       },
+       {
+        "name": "Houston Texans",
+        "point": null,
+        "price": 138
+       }
+      ]
+     }
+    },
+    {
+     "book": "betrivers",
+     "last_update": "2026-11-29T19:36:52Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:52Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Baltimore Ravens",
+        "point": null,
+        "price": -177
+       },
+       {
+        "name": "Houston Texans",
+        "point": null,
+        "price": 138
+       }
+      ]
+     }
+    },
+    {
+     "book": "betmgm",
+     "last_update": "2026-11-29T19:35:43Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:43Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Baltimore Ravens",
+        "point": null,
+        "price": -190
+       },
+       {
+        "name": "Houston Texans",
+        "point": null,
+        "price": 140
+       }
+      ]
+     }
+    },
+    {
+     "book": "bovada",
+     "last_update": "2026-11-29T19:33:05Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:33:05Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Baltimore Ravens",
+        "point": null,
+        "price": -170
+       },
+       {
+        "name": "Houston Texans",
+        "point": null,
+        "price": 130
+       }
+      ]
+     }
+    },
+    {
+     "book": "mybookieag",
+     "last_update": "2026-11-29T19:36:19Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:19Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Baltimore Ravens",
+        "point": null,
+        "price": -200
+       },
+       {
+        "name": "Houston Texans",
+        "point": null,
+        "price": 140
+       }
+      ]
+     }
+    },
+    {
+     "book": "fanatics",
+     "last_update": "2026-11-29T19:36:54Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:54Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Baltimore Ravens",
+        "point": null,
+        "price": -170
+       },
+       {
+        "name": "Houston Texans",
+        "point": null,
+        "price": 130
+       }
+      ]
+     }
+    }
+   ],
+   "commence_time": "2026-11-29T18:02:56Z",
+   "home": "HOU",
+   "home_raw": "Houston Texans",
+   "n_books": 8,
+   "odds_api_event_id": "60d0c074801985c1062795362a24200e"
+  },
+  {
+   "away": "NYG",
+   "away_raw": "New York Giants",
+   "books": [
+    {
+     "book": "draftkings",
+     "last_update": "2026-11-29T19:35:13Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:13Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Indianapolis Colts",
+        "point": null,
+        "price": -112
+       },
+       {
+        "name": "New York Giants",
+        "point": null,
+        "price": -118
+       }
+      ]
+     }
+    },
+    {
+     "book": "williamhill_us",
+     "last_update": "2026-11-29T19:36:20Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:20Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Indianapolis Colts",
+        "point": null,
+        "price": -113
+       },
+       {
+        "name": "New York Giants",
+        "point": null,
+        "price": -115
+       }
+      ]
+     }
+    },
+    {
+     "book": "fanduel",
+     "last_update": "2026-11-29T19:36:50Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:50Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Indianapolis Colts",
+        "point": null,
+        "price": -115
+       },
+       {
+        "name": "New York Giants",
+        "point": null,
+        "price": -111
+       }
+      ]
+     }
+    },
+    {
+     "book": "betrivers",
+     "last_update": "2026-11-29T19:36:52Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:52Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Indianapolis Colts",
+        "point": null,
+        "price": -120
+       },
+       {
+        "name": "New York Giants",
+        "point": null,
+        "price": -107
+       }
+      ]
+     }
+    },
+    {
+     "book": "betmgm",
+     "last_update": "2026-11-29T19:35:43Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:43Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Indianapolis Colts",
+        "point": null,
+        "price": -115
+       },
+       {
+        "name": "New York Giants",
+        "point": null,
+        "price": -110
+       }
+      ]
+     }
+    },
+    {
+     "book": "bovada",
+     "last_update": "2026-11-29T19:30:51Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:30:51Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Indianapolis Colts",
+        "point": null,
+        "price": -115
+       },
+       {
+        "name": "New York Giants",
+        "point": null,
+        "price": -115
+       }
+      ]
+     }
+    },
+    {
+     "book": "mybookieag",
+     "last_update": "2026-11-29T19:36:19Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:19Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Indianapolis Colts",
+        "point": null,
+        "price": -125
+       },
+       {
+        "name": "New York Giants",
+        "point": null,
+        "price": -111
+       }
+      ]
+     }
+    },
+    {
+     "book": "fanatics",
+     "last_update": "2026-11-29T19:36:54Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:54Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Indianapolis Colts",
+        "point": null,
+        "price": -115
+       },
+       {
+        "name": "New York Giants",
+        "point": null,
+        "price": -115
+       }
+      ]
+     }
+    }
+   ],
+   "commence_time": "2026-11-29T18:03:56Z",
+   "home": "IND",
+   "home_raw": "Indianapolis Colts",
+   "n_books": 8,
+   "odds_api_event_id": "e9da808e36e1b7475698a57465ad4519"
+  },
+  {
+   "away": "NE",
+   "away_raw": "New England Patriots",
+   "books": [
+    {
+     "book": "draftkings",
+     "last_update": "2026-11-29T19:35:13Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:13Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Los Angeles Chargers",
+        "point": null,
+        "price": 150
+       },
+       {
+        "name": "New England Patriots",
+        "point": null,
+        "price": -178
+       }
+      ]
+     }
+    },
+    {
+     "book": "williamhill_us",
+     "last_update": "2026-11-29T19:36:20Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:20Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Los Angeles Chargers",
+        "point": null,
+        "price": 150
+       },
+       {
+        "name": "New England Patriots",
+        "point": null,
+        "price": -179
+       }
+      ]
+     }
+    },
+    {
+     "book": "betus",
+     "last_update": "2026-11-29T19:36:50Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:50Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Los Angeles Chargers",
+        "point": null,
+        "price": 159
+       },
+       {
+        "name": "New England Patriots",
+        "point": null,
+        "price": -185
+       }
+      ]
+     }
+    },
+    {
+     "book": "fanduel",
+     "last_update": "2026-11-29T19:36:50Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:50Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Los Angeles Chargers",
+        "point": null,
+        "price": 146
+       },
+       {
+        "name": "New England Patriots",
+        "point": null,
+        "price": -174
+       }
+      ]
+     }
+    },
+    {
+     "book": "betrivers",
+     "last_update": "2026-11-29T19:36:52Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:52Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Los Angeles Chargers",
+        "point": null,
+        "price": 133
+       },
+       {
+        "name": "New England Patriots",
+        "point": null,
+        "price": -165
+       }
+      ]
+     }
+    },
+    {
+     "book": "lowvig",
+     "last_update": "2026-11-29T19:36:20Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:20Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Los Angeles Chargers",
+        "point": null,
+        "price": 149
+       },
+       {
+        "name": "New England Patriots",
+        "point": null,
+        "price": -170
+       }
+      ]
+     }
+    },
+    {
+     "book": "betonlineag",
+     "last_update": "2026-11-29T19:36:19Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:19Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Los Angeles Chargers",
+        "point": null,
+        "price": 149
+       },
+       {
+        "name": "New England Patriots",
+        "point": null,
+        "price": -170
+       }
+      ]
+     }
+    },
+    {
+     "book": "betmgm",
+     "last_update": "2026-11-29T19:35:43Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:43Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Los Angeles Chargers",
+        "point": null,
+        "price": 150
+       },
+       {
+        "name": "New England Patriots",
+        "point": null,
+        "price": -175
+       }
+      ]
+     }
+    },
+    {
+     "book": "circasports",
+     "last_update": "2026-11-29T19:36:52Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:52Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Los Angeles Chargers",
+        "point": null,
+        "price": 160
+       },
+       {
+        "name": "New England Patriots",
+        "point": null,
+        "price": -185
+       }
+      ]
+     }
+    },
+    {
+     "book": "bovada",
+     "last_update": "2026-11-29T19:35:18Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:18Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Los Angeles Chargers",
+        "point": null,
+        "price": 160
+       },
+       {
+        "name": "New England Patriots",
+        "point": null,
+        "price": -185
+       }
+      ]
+     }
+    },
+    {
+     "book": "mybookieag",
+     "last_update": "2026-11-29T19:36:19Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:19Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Los Angeles Chargers",
+        "point": null,
+        "price": 156
+       },
+       {
+        "name": "New England Patriots",
+        "point": null,
+        "price": -183
+       }
+      ]
+     }
+    },
+    {
+     "book": "fanatics",
+     "last_update": "2026-11-29T19:36:54Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:54Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Los Angeles Chargers",
+        "point": null,
+        "price": 150
+       },
+       {
+        "name": "New England Patriots",
+        "point": null,
+        "price": -180
+       }
+      ]
+     }
+    }
+   ],
+   "commence_time": "2026-11-29T21:05:00Z",
+   "home": "LAC",
+   "home_raw": "Los Angeles Chargers",
+   "n_books": 12,
+   "odds_api_event_id": "c64ceba13ede564e8658693e3171e7f9"
+  },
+  {
+   "away": "WAS",
+   "away_raw": "Washington Commanders",
+   "books": [
+    {
+     "book": "draftkings",
+     "last_update": "2026-11-29T19:35:13Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:13Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Arizona Cardinals",
+        "point": null,
+        "price": 254
+       },
+       {
+        "name": "Washington Commanders",
+        "point": null,
+        "price": -313
+       }
+      ]
+     }
+    },
+    {
+     "book": "betus",
+     "last_update": "2026-11-29T19:36:50Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:50Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Arizona Cardinals",
+        "point": null,
+        "price": 250
+       },
+       {
+        "name": "Washington Commanders",
+        "point": null,
+        "price": -300
+       }
+      ]
+     }
+    },
+    {
+     "book": "williamhill_us",
+     "last_update": "2026-11-29T19:36:20Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:20Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Arizona Cardinals",
+        "point": null,
+        "price": 250
+       },
+       {
+        "name": "Washington Commanders",
+        "point": null,
+        "price": -320
+       }
+      ]
+     }
+    },
+    {
+     "book": "fanduel",
+     "last_update": "2026-11-29T19:36:50Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:50Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Arizona Cardinals",
+        "point": null,
+        "price": 260
+       },
+       {
+        "name": "Washington Commanders",
+        "point": null,
+        "price": -320
+       }
+      ]
+     }
+    },
+    {
+     "book": "betrivers",
+     "last_update": "2026-11-29T19:36:52Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:52Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Arizona Cardinals",
+        "point": null,
+        "price": 250
+       },
+       {
+        "name": "Washington Commanders",
+        "point": null,
+        "price": -335
+       }
+      ]
+     }
+    },
+    {
+     "book": "lowvig",
+     "last_update": "2026-11-29T19:36:20Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:20Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Arizona Cardinals",
+        "point": null,
+        "price": 252
+       },
+       {
+        "name": "Washington Commanders",
+        "point": null,
+        "price": -310
+       }
+      ]
+     }
+    },
+    {
+     "book": "betonlineag",
+     "last_update": "2026-11-29T19:36:19Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:19Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Arizona Cardinals",
+        "point": null,
+        "price": 252
+       },
+       {
+        "name": "Washington Commanders",
+        "point": null,
+        "price": -310
+       }
+      ]
+     }
+    },
+    {
+     "book": "betmgm",
+     "last_update": "2026-11-29T19:35:43Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:43Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Arizona Cardinals",
+        "point": null,
+        "price": 250
+       },
+       {
+        "name": "Washington Commanders",
+        "point": null,
+        "price": -300
+       }
+      ]
+     }
+    },
+    {
+     "book": "circasports",
+     "last_update": "2026-11-29T19:36:52Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:52Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Arizona Cardinals",
+        "point": null,
+        "price": 250
+       },
+       {
+        "name": "Washington Commanders",
+        "point": null,
+        "price": -300
+       }
+      ]
+     }
+    },
+    {
+     "book": "bovada",
+     "last_update": "2026-11-29T19:35:18Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:18Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Arizona Cardinals",
+        "point": null,
+        "price": 245
+       },
+       {
+        "name": "Washington Commanders",
+        "point": null,
+        "price": -295
+       }
+      ]
+     }
+    },
+    {
+     "book": "mybookieag",
+     "last_update": "2026-11-29T19:36:19Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:19Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Arizona Cardinals",
+        "point": null,
+        "price": 246
+       },
+       {
+        "name": "Washington Commanders",
+        "point": null,
+        "price": -300
+       }
+      ]
+     }
+    },
+    {
+     "book": "fanatics",
+     "last_update": "2026-11-29T19:36:54Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:54Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Arizona Cardinals",
+        "point": null,
+        "price": 250
+       },
+       {
+        "name": "Washington Commanders",
+        "point": null,
+        "price": -320
+       }
+      ]
+     }
+    }
+   ],
+   "commence_time": "2026-11-29T21:25:00Z",
+   "home": "ARI",
+   "home_raw": "Arizona Cardinals",
+   "n_books": 12,
+   "odds_api_event_id": "69a1dbe9de3d3212c3a7a55be5d204ab"
+  },
+  {
+   "away": "SEA",
+   "away_raw": "Seattle Seahawks",
+   "books": [
+    {
+     "book": "draftkings",
+     "last_update": "2026-11-29T19:35:13Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:13Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "San Francisco 49ers",
+        "point": null,
+        "price": 102
+       },
+       {
+        "name": "Seattle Seahawks",
+        "point": null,
+        "price": -120
+       }
+      ]
+     }
+    },
+    {
+     "book": "betus",
+     "last_update": "2026-11-29T19:36:50Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:50Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "San Francisco 49ers",
+        "point": null,
+        "price": 100
+       },
+       {
+        "name": "Seattle Seahawks",
+        "point": null,
+        "price": -120
+       }
+      ]
+     }
+    },
+    {
+     "book": "williamhill_us",
+     "last_update": "2026-11-29T19:36:20Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:20Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "San Francisco 49ers",
+        "point": null,
+        "price": -103
+       },
+       {
+        "name": "Seattle Seahawks",
+        "point": null,
+        "price": -115
+       }
+      ]
+     }
+    },
+    {
+     "book": "fanduel",
+     "last_update": "2026-11-29T19:36:50Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:50Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "San Francisco 49ers",
+        "point": null,
+        "price": 102
+       },
+       {
+        "name": "Seattle Seahawks",
+        "point": null,
+        "price": -120
+       }
+      ]
+     }
+    },
+    {
+     "book": "betrivers",
+     "last_update": "2026-11-29T19:36:52Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:52Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "San Francisco 49ers",
+        "point": null,
+        "price": -104
+       },
+       {
+        "name": "Seattle Seahawks",
+        "point": null,
+        "price": -118
+       }
+      ]
+     }
+    },
+    {
+     "book": "lowvig",
+     "last_update": "2026-11-29T19:36:20Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:20Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "San Francisco 49ers",
+        "point": null,
+        "price": -102
+       },
+       {
+        "name": "Seattle Seahawks",
+        "point": null,
+        "price": -118
+       }
+      ]
+     }
+    },
+    {
+     "book": "betonlineag",
+     "last_update": "2026-11-29T19:36:19Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:19Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "San Francisco 49ers",
+        "point": null,
+        "price": -102
+       },
+       {
+        "name": "Seattle Seahawks",
+        "point": null,
+        "price": -118
+       }
+      ]
+     }
+    },
+    {
+     "book": "betmgm",
+     "last_update": "2026-11-29T19:35:43Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:43Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "San Francisco 49ers",
+        "point": null,
+        "price": 100
+       },
+       {
+        "name": "Seattle Seahawks",
+        "point": null,
+        "price": -118
+       }
+      ]
+     }
+    },
+    {
+     "book": "bovada",
+     "last_update": "2026-11-29T19:35:18Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:18Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "San Francisco 49ers",
+        "point": null,
+        "price": 100
+       },
+       {
+        "name": "Seattle Seahawks",
+        "point": null,
+        "price": -120
+       }
+      ]
+     }
+    },
+    {
+     "book": "circasports",
+     "last_update": "2026-11-29T19:36:52Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:52Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "San Francisco 49ers",
+        "point": null,
+        "price": -105
+       },
+       {
+        "name": "Seattle Seahawks",
+        "point": null,
+        "price": -115
+       }
+      ]
+     }
+    },
+    {
+     "book": "mybookieag",
+     "last_update": "2026-11-29T19:36:19Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:19Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "San Francisco 49ers",
+        "point": null,
+        "price": 100
+       },
+       {
+        "name": "Seattle Seahawks",
+        "point": null,
+        "price": -118
+       }
+      ]
+     }
+    },
+    {
+     "book": "fanatics",
+     "last_update": "2026-11-29T19:36:54Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:54Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "San Francisco 49ers",
+        "point": null,
+        "price": 100
+       },
+       {
+        "name": "Seattle Seahawks",
+        "point": null,
+        "price": -120
+       }
+      ]
+     }
+    }
+   ],
+   "commence_time": "2026-11-29T21:25:00Z",
+   "home": "SF",
+   "home_raw": "San Francisco 49ers",
+   "n_books": 12,
+   "odds_api_event_id": "d68dced0b26726890b9c79bd19a5ffe5"
+  },
+  {
+   "away": "LV",
+   "away_raw": "Las Vegas Raiders",
+   "books": [
+    {
+     "book": "draftkings",
+     "last_update": "2026-11-29T19:35:13Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:13Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Cleveland Browns",
+        "point": null,
+        "price": -255
+       },
+       {
+        "name": "Las Vegas Raiders",
+        "point": null,
+        "price": 210
+       }
+      ]
+     }
+    },
+    {
+     "book": "williamhill_us",
+     "last_update": "2026-11-29T19:36:20Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:20Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Cleveland Browns",
+        "point": null,
+        "price": -250
+       },
+       {
+        "name": "Las Vegas Raiders",
+        "point": null,
+        "price": 205
+       }
+      ]
+     }
+    },
+    {
+     "book": "fanduel",
+     "last_update": "2026-11-29T19:36:50Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:50Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Cleveland Browns",
+        "point": null,
+        "price": -255
+       },
+       {
+        "name": "Las Vegas Raiders",
+        "point": null,
+        "price": 210
+       }
+      ]
+     }
+    },
+    {
+     "book": "betrivers",
+     "last_update": "2026-11-29T19:36:52Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:52Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Cleveland Browns",
+        "point": null,
+        "price": -250
+       },
+       {
+        "name": "Las Vegas Raiders",
+        "point": null,
+        "price": 205
+       }
+      ]
+     }
+    },
+    {
+     "book": "betonlineag",
+     "last_update": "2026-11-29T19:36:19Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:19Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Cleveland Browns",
+        "point": null,
+        "price": -250
+       },
+       {
+        "name": "Las Vegas Raiders",
+        "point": null,
+        "price": 207
+       }
+      ]
+     }
+    },
+    {
+     "book": "betus",
+     "last_update": "2026-11-29T19:36:50Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:50Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Cleveland Browns",
+        "point": null,
+        "price": -250
+       },
+       {
+        "name": "Las Vegas Raiders",
+        "point": null,
+        "price": 210
+       }
+      ]
+     }
+    },
+    {
+     "book": "lowvig",
+     "last_update": "2026-11-29T19:36:20Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:20Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Cleveland Browns",
+        "point": null,
+        "price": -250
+       },
+       {
+        "name": "Las Vegas Raiders",
+        "point": null,
+        "price": 207
+       }
+      ]
+     }
+    },
+    {
+     "book": "betmgm",
+     "last_update": "2026-11-29T19:35:43Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:43Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Cleveland Browns",
+        "point": null,
+        "price": -250
+       },
+       {
+        "name": "Las Vegas Raiders",
+        "point": null,
+        "price": 210
+       }
+      ]
+     }
+    },
+    {
+     "book": "circasports",
+     "last_update": "2026-11-29T19:36:52Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:52Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Cleveland Browns",
+        "point": null,
+        "price": -265
+       },
+       {
+        "name": "Las Vegas Raiders",
+        "point": null,
+        "price": 225
+       }
+      ]
+     }
+    },
+    {
+     "book": "bovada",
+     "last_update": "2026-11-29T19:35:18Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:18Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Cleveland Browns",
+        "point": null,
+        "price": -245
+       },
+       {
+        "name": "Las Vegas Raiders",
+        "point": null,
+        "price": 205
+       }
+      ]
+     }
+    },
+    {
+     "book": "mybookieag",
+     "last_update": "2026-11-29T19:36:19Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:19Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Cleveland Browns",
+        "point": null,
+        "price": -265
+       },
+       {
+        "name": "Las Vegas Raiders",
+        "point": null,
+        "price": 218
+       }
+      ]
+     }
+    },
+    {
+     "book": "fanatics",
+     "last_update": "2026-11-29T19:36:54Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:54Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Cleveland Browns",
+        "point": null,
+        "price": -260
+       },
+       {
+        "name": "Las Vegas Raiders",
+        "point": null,
+        "price": 210
+       }
+      ]
+     }
+    }
+   ],
+   "commence_time": "2026-11-30T01:20:00Z",
+   "home": "CLE",
+   "home_raw": "Cleveland Browns",
+   "n_books": 12,
+   "odds_api_event_id": "eaa993c3d62d6b5aeb6142cdd7862fd5"
+  },
+  {
+   "away": "CAR",
+   "away_raw": "Carolina Panthers",
+   "books": [
+    {
+     "book": "draftkings",
+     "last_update": "2026-11-29T19:35:13Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:13Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Carolina Panthers",
+        "point": null,
+        "price": 143
+       },
+       {
+        "name": "Tampa Bay Buccaneers",
+        "point": null,
+        "price": -170
+       }
+      ]
+     }
+    },
+    {
+     "book": "williamhill_us",
+     "last_update": "2026-11-29T19:36:20Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:20Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Carolina Panthers",
+        "point": null,
+        "price": 142
+       },
+       {
+        "name": "Tampa Bay Buccaneers",
+        "point": null,
+        "price": -170
+       }
+      ]
+     }
+    },
+    {
+     "book": "betus",
+     "last_update": "2026-11-29T19:36:50Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:50Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Carolina Panthers",
+        "point": null,
+        "price": 146
+       },
+       {
+        "name": "Tampa Bay Buccaneers",
+        "point": null,
+        "price": -170
+       }
+      ]
+     }
+    },
+    {
+     "book": "fanduel",
+     "last_update": "2026-11-29T19:36:50Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:50Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Carolina Panthers",
+        "point": null,
+        "price": 146
+       },
+       {
+        "name": "Tampa Bay Buccaneers",
+        "point": null,
+        "price": -174
+       }
+      ]
+     }
+    },
+    {
+     "book": "betrivers",
+     "last_update": "2026-11-29T19:36:52Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:52Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Carolina Panthers",
+        "point": null,
+        "price": 133
+       },
+       {
+        "name": "Tampa Bay Buccaneers",
+        "point": null,
+        "price": -162
+       }
+      ]
+     }
+    },
+    {
+     "book": "lowvig",
+     "last_update": "2026-11-29T19:36:20Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:20Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Carolina Panthers",
+        "point": null,
+        "price": 148
+       },
+       {
+        "name": "Tampa Bay Buccaneers",
+        "point": null,
+        "price": -168
+       }
+      ]
+     }
+    },
+    {
+     "book": "betonlineag",
+     "last_update": "2026-11-29T19:36:19Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:19Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Carolina Panthers",
+        "point": null,
+        "price": 148
+       },
+       {
+        "name": "Tampa Bay Buccaneers",
+        "point": null,
+        "price": -168
+       }
+      ]
+     }
+    },
+    {
+     "book": "betmgm",
+     "last_update": "2026-11-29T19:35:43Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:43Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Carolina Panthers",
+        "point": null,
+        "price": 145
+       },
+       {
+        "name": "Tampa Bay Buccaneers",
+        "point": null,
+        "price": -175
+       }
+      ]
+     }
+    },
+    {
+     "book": "bovada",
+     "last_update": "2026-11-29T19:35:18Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:18Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Carolina Panthers",
+        "point": null,
+        "price": 145
+       },
+       {
+        "name": "Tampa Bay Buccaneers",
+        "point": null,
+        "price": -170
+       }
+      ]
+     }
+    },
+    {
+     "book": "circasports",
+     "last_update": "2026-11-29T19:36:52Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:52Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Carolina Panthers",
+        "point": null,
+        "price": 150
+       },
+       {
+        "name": "Tampa Bay Buccaneers",
+        "point": null,
+        "price": -170
+       }
+      ]
+     }
+    },
+    {
+     "book": "mybookieag",
+     "last_update": "2026-11-29T19:36:19Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:19Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Carolina Panthers",
+        "point": null,
+        "price": 148
+       },
+       {
+        "name": "Tampa Bay Buccaneers",
+        "point": null,
+        "price": -185
+       }
+      ]
+     }
+    },
+    {
+     "book": "fanatics",
+     "last_update": "2026-11-29T19:36:54Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:54Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Carolina Panthers",
+        "point": null,
+        "price": 145
+       },
+       {
+        "name": "Tampa Bay Buccaneers",
+        "point": null,
+        "price": -175
+       }
+      ]
+     }
+    }
+   ],
+   "commence_time": "2026-12-01T01:15:00Z",
+   "home": "TB",
+   "home_raw": "Tampa Bay Buccaneers",
+   "n_books": 12,
+   "odds_api_event_id": "2cdaecba7c0bff9b58a48a82e6ee17a7"
+  },
+  {
+   "away": "KC",
+   "away_raw": "Kansas City Chiefs",
+   "books": [
+    {
+     "book": "draftkings",
+     "last_update": "2026-11-29T19:35:13Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:13Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Kansas City Chiefs",
+        "point": null,
+        "price": -119
+       },
+       {
+        "name": "Los Angeles Rams",
+        "point": null,
+        "price": 101
+       }
+      ]
+     }
+    },
+    {
+     "book": "williamhill_us",
+     "last_update": "2026-11-29T19:36:20Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:20Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Kansas City Chiefs",
+        "point": null,
+        "price": -122
+       },
+       {
+        "name": "Los Angeles Rams",
+        "point": null,
+        "price": 105
+       }
+      ]
+     }
+    },
+    {
+     "book": "betrivers",
+     "last_update": "2026-11-29T19:36:52Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:52Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Kansas City Chiefs",
+        "point": null,
+        "price": -112
+       },
+       {
+        "name": "Los Angeles Rams",
+        "point": null,
+        "price": -109
+       }
+      ]
+     }
+    },
+    {
+     "book": "mybookieag",
+     "last_update": "2026-11-29T19:36:19Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:36:19Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Kansas City Chiefs",
+        "point": null,
+        "price": -123
+       },
+       {
+        "name": "Los Angeles Rams",
+        "point": null,
+        "price": 100
+       }
+      ]
+     }
+    },
+    {
+     "book": "bovada",
+     "last_update": "2026-11-29T19:35:18Z",
+     "market_last_update": {
+      "h2h": "2026-11-29T19:35:18Z"
+     },
+     "markets": {
+      "h2h": [
+       {
+        "name": "Kansas City Chiefs",
+        "point": null,
+        "price": -127
+       },
+       {
+        "name": "Los Angeles Rams",
+        "point": null,
+        "price": 107
+       }
+      ]
+     }
+    }
+   ],
+   "commence_time": "2026-12-04T01:15:00Z",
+   "home": "LA",
+   "home_raw": "Los Angeles Rams",
+   "n_books": 5,
+   "odds_api_event_id": "06e52a676b516186989e3b181a37c8a7"
+  }
+ ],
+ "identity": "canonical",
+ "markets": "h2h",
+ "n_events": 12,
+ "regions": "us",
+ "sport_key": "americanfootball_nfl",
+ "tier": "A"
+}

@@ -497,7 +497,38 @@
    "clv_status": "measured",
    "graded_utc": "2026-11-29T18:58:56Z",
    "entry_key": "fp-v0.4-market-observation-v1|2026-11-24|ncaaf|SMU Mustangs @ Stanford Cardinal|2026-11-28T20:30:00Z|research_free"
+  },
+  {
+   "research_version_id": "fp-v0.4-market-observation-v1",
+   "research_authority": "research_only_no_selection_delivery_or_holdout",
+   "tier": "research_premium",
+   "record_cohort": "fp-v0.4-market-observation-v1",
+   "is_official": false,
+   "sport": "nfl",
+   "slate_week": "2026-11-24",
+   "matchup": "NYG @ IND",
+   "kickoff_utc": "2026-11-29T18:00:00Z",
+   "side": "Indianapolis Colts",
+   "best_price": 221,
+   "best_book": "draftkings",
+   "books_at_best": 2,
+   "eff_overround_pts": 1.302,
+   "fair_side": 0.3126,
+   "t24_capture": "nfl_20261128T123726Z.json",
+   "t24_hours_before_kickoff": 29.38,
+   "observed_utc": "2026-11-28T19:37:29Z",
+   "espn_event_id": "401873088",
+   "final": "34-30",
+   "result": "loss",
+   "units": 0,
+   "pnl_per_unit": -1.0,
+   "_pnl_note": "Hypothetical research analysis only. pnl_per_unit shows what one unit would have returned. No stake was placed or recorded.",
+   "clv_pts": 0.883,
+   "close_capture": "nfl_20261129T153721Z.json",
+   "clv_status": "measured",
+   "graded_utc": "2026-11-30T23:53:59Z",
+   "entry_key": "fp-v0.4-market-observation-v1|2026-11-24|nfl|NYG @ IND|2026-11-29T18:00:00Z|research_premium"
   }
  ],
- "updated_utc": "2026-11-29T18:58:56Z"
+ "updated_utc": "2026-11-30T23:53:59Z"
 }

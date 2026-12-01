@@ -24746,6 +24746,40 @@
    "sha256": "e528fb602545f1553c049c2381f48baa2265350503aec5601e2ec7f8a6d3bd67",
    "sport": "nfl"
   },
+  "fp-v0.4|nfl|CAR @ TB|2026-12-01T01:15:00Z": {
+   "block": {
+    "away": "Carolina Panthers",
+    "best_book": "circasports",
+    "best_price": 150,
+    "books_at_best": 4,
+    "clv_pts": null,
+    "eff_overround_pts": 1.832,
+    "fair_away": 0.39281,
+    "fair_home": 0.60719,
+    "fair_side": 0.39281,
+    "home": "Tampa Bay Buccaneers",
+    "kickoff_utc": "2026-12-01T01:15:00Z",
+    "league": "NFL",
+    "matchup": "CAR @ TB",
+    "move_pts": null,
+    "n_books": 12,
+    "offshore_best": null,
+    "raw_overround_pts": 3.696,
+    "relative_price_discount": -0.0182962963,
+    "selection_eligible": true,
+    "selection_reason": "eligible",
+    "selection_version": "fp-v0.4",
+    "side": "Carolina Panthers",
+    "sport": "nfl",
+    "t24_capture": "nfl_20261129T193721Z.json",
+    "t24_hours_before_kickoff": 29.63
+   },
+   "committed_utc": "2026-12-01T00:37:26Z",
+   "kickoff_utc": "2026-12-01T01:15:00Z",
+   "matchup": "CAR @ TB",
+   "sha256": "6368f8ffdebe3ccc152d86eaf63a2f6fd5c964a3a852b79399771d6a9bfd5220",
+   "sport": "nfl"
+  },
   "fp-v0.4|nfl|CHI @ ATL|2026-10-18T17:00:00Z": {
    "block": {
     "away": "Chicago Bears",

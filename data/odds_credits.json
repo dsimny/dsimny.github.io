@@ -1,26 +1,6 @@
 {
  "readings": [
   {
-   "remaining": 19796,
-   "used": 204,
-   "last_call_cost": 1,
-   "markets": "h2h",
-   "regions": "us",
-   "http_status": 200,
-   "source": "football_fetch_odds:ncaaf",
-   "read_utc": "2026-11-28T11:37:21Z"
-  },
-  {
-   "remaining": 19795,
-   "used": 205,
-   "last_call_cost": 1,
-   "markets": "h2h",
-   "regions": "us",
-   "http_status": 200,
-   "source": "football_fetch_odds:ncaaf",
-   "read_utc": "2026-11-28T11:47:20Z"
-  },
-  {
    "remaining": 19794,
    "used": 206,
    "last_call_cost": 1,
@@ -599,6 +579,26 @@
    "http_status": 401,
    "source": "football_fetch_odds:nfl",
    "read_utc": "2026-12-03T22:37:25Z"
+  },
+  {
+   "remaining": null,
+   "used": null,
+   "last_call_cost": null,
+   "markets": "h2h",
+   "regions": "us",
+   "http_status": 401,
+   "source": "football_fetch_odds:ncaaf",
+   "read_utc": "2026-12-03T22:47:23Z"
+  },
+  {
+   "remaining": null,
+   "used": null,
+   "last_call_cost": null,
+   "markets": "h2h",
+   "regions": "us",
+   "http_status": 401,
+   "source": "football_fetch_odds:nfl",
+   "read_utc": "2026-12-03T22:47:25Z"
   }
  ],
  "note": "The Odds API bills one credit per market per region per call. Free tier: 500/month. See CLAUDE.md for the budget and the decision rule for upgrading."

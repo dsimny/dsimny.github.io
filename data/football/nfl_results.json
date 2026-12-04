@@ -3406,20 +3406,20 @@
    "away": "KC",
    "away_abbr": "KC",
    "away_name": "Kansas City Chiefs",
-   "away_score": null,
+   "away_score": 17,
    "espn_event_id": "401873096",
-   "final": false,
+   "final": true,
    "home": "LA",
    "home_abbr": "LAR",
    "home_name": "Los Angeles Rams",
-   "home_score": null,
+   "home_score": 10,
    "kickoff_utc": "2026-12-04T01:15:00Z",
-   "margin": null,
+   "margin": -7,
    "season_slug": "regular-season",
    "season_type": 2,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 27
   },
   "401873272": {
    "away": "DET",
@@ -4334,5 +4334,5 @@
    "total": 39
   }
  },
- "updated_utc": "2026-12-03T13:04:07Z"
+ "updated_utc": "2026-12-04T19:34:07Z"
 }

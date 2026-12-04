@@ -6594,6 +6594,25 @@
    "status": "STATUS_FINAL",
    "total": 50
   },
+  "401858318": {
+   "away": "Wake Forest Demon Deacons",
+   "away_abbr": "WAKE",
+   "away_key": "wakeforestdemondeacons",
+   "away_score": null,
+   "espn_event_id": "401858318",
+   "final": false,
+   "home": "Miami Hurricanes",
+   "home_abbr": "MIA",
+   "home_key": "miamihurricanes",
+   "home_score": null,
+   "kickoff_utc": "2026-12-05T17:00:00Z",
+   "margin": null,
+   "season_slug": "regular-season",
+   "season_type": 2,
+   "season_year": 2026,
+   "status": "STATUS_SCHEDULED",
+   "total": null
+  },
   "401858422": {
    "away": "Eastern Illinois Panthers",
    "away_abbr": "EIU",
@@ -14840,6 +14859,25 @@
    "status": "STATUS_FINAL",
    "total": 45
   },
+  "401869532": {
+   "away": "North Texas Mean Green",
+   "away_abbr": "UNT",
+   "away_key": "northtexasmeangreen",
+   "away_score": null,
+   "espn_event_id": "401869532",
+   "final": false,
+   "home": "UTSA Roadrunners",
+   "home_abbr": "UTSA",
+   "home_key": "utsaroadrunners",
+   "home_score": null,
+   "kickoff_utc": "2026-12-06T01:00:00Z",
+   "margin": null,
+   "season_slug": "regular-season",
+   "season_type": 2,
+   "season_year": 2026,
+   "status": "STATUS_SCHEDULED",
+   "total": null
+  },
   "401869533": {
    "away": "Texas Tech Red Raiders",
    "away_abbr": "TTU",
@@ -14852,6 +14890,25 @@
    "home_key": "utahutes",
    "home_score": null,
    "kickoff_utc": "2026-12-05T01:00:00Z",
+   "margin": null,
+   "season_slug": "regular-season",
+   "season_type": 2,
+   "season_year": 2026,
+   "status": "STATUS_SCHEDULED",
+   "total": null
+  },
+  "401869534": {
+   "away": "UCLA Bruins",
+   "away_abbr": "UCLA",
+   "away_key": "uclabruins",
+   "away_score": null,
+   "espn_event_id": "401869534",
+   "final": false,
+   "home": "Indiana Hoosiers",
+   "home_abbr": "IU",
+   "home_key": "indianahoosiers",
+   "home_score": null,
+   "kickoff_utc": "2026-12-06T01:00:00Z",
    "margin": null,
    "season_slug": "regular-season",
    "season_type": 2,
@@ -14878,6 +14935,25 @@
    "status": "STATUS_SCHEDULED",
    "total": null
   },
+  "401869536": {
+   "away": "Toledo Rockets",
+   "away_abbr": "TOL",
+   "away_key": "toledorockets",
+   "away_score": null,
+   "espn_event_id": "401869536",
+   "final": false,
+   "home": "Buffalo Bulls",
+   "home_abbr": "BUFF",
+   "home_key": "buffalobulls",
+   "home_score": null,
+   "kickoff_utc": "2026-12-05T17:00:00Z",
+   "margin": null,
+   "season_slug": "regular-season",
+   "season_type": 2,
+   "season_year": 2026,
+   "status": "STATUS_SCHEDULED",
+   "total": null
+  },
   "401869542": {
    "away": "San Diego State Aztecs",
    "away_abbr": "SDSU",
@@ -14890,6 +14966,25 @@
    "home_key": "boisestatebroncos",
    "home_score": null,
    "kickoff_utc": "2026-12-05T01:00:00Z",
+   "margin": null,
+   "season_slug": "regular-season",
+   "season_type": 2,
+   "season_year": 2026,
+   "status": "STATUS_SCHEDULED",
+   "total": null
+  },
+  "401869545": {
+   "away": "Texas Longhorns",
+   "away_abbr": "TEX",
+   "away_key": "texaslonghorns",
+   "away_score": null,
+   "espn_event_id": "401869545",
+   "final": false,
+   "home": "Georgia Bulldogs",
+   "home_abbr": "UGA",
+   "home_key": "georgiabulldogs",
+   "home_score": null,
+   "kickoff_utc": "2026-12-05T21:00:00Z",
    "margin": null,
    "season_slug": "regular-season",
    "season_type": 2,
@@ -17026,5 +17121,5 @@
    "total": null
   }
  },
- "updated_utc": "2026-12-03T13:04:06Z"
+ "updated_utc": "2026-12-04T19:34:06Z"
 }

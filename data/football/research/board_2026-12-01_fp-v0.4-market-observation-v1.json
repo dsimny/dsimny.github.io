@@ -1,0 +1,165 @@
+{
+ "_note": "Layer 1 only. Every number here is measured from captured prices; none is modelled and none is predicted. Makes NO expectation claim - see docs/FOOTBALL_PIPELINE.md section 1. Zero units: football does not stake.",
+ "_research_note": "This is a research observation produced under 'fp-v0.4-market-observation-v1' (frozen 2026-09-17). It is not a recommendation, not part of the official football record, and may not be retroactively promoted into the official record. All observations are 0 units. See docs/FOOTBALL_RESEARCH_FP_V04_OBSERVATION.md for the full authority statement.",
+ "asof_utc": "2026-12-05T19:37:26Z",
+ "coverage_status": "manual review",
+ "decision_made": true,
+ "decision_moment_utc": "2026-12-05T19:00:00Z",
+ "excluded_share": 0.9524,
+ "free": null,
+ "games": [
+  {
+   "away": "Carolina Panthers",
+   "best_book": "circasports",
+   "best_price": 150,
+   "books_at_best": 4,
+   "clv_pts": null,
+   "commitment_sha": "6368f8ffdebe3ccc152d86eaf63a2f6fd5c964a3a852b79399771d6a9bfd5220",
+   "committed_utc": "2026-12-01T00:37:26Z",
+   "eff_overround_pts": 1.832,
+   "fair_away": 0.39281,
+   "fair_home": 0.60719,
+   "fair_side": 0.39281,
+   "home": "Tampa Bay Buccaneers",
+   "kickoff_utc": "2026-12-01T01:15:00Z",
+   "league": "NFL",
+   "matchup": "CAR @ TB",
+   "move_pts": null,
+   "n_books": 12,
+   "offshore_best": null,
+   "rank": 1,
+   "raw_overround_pts": 3.696,
+   "relative_price_discount": -0.0182962963,
+   "restated": false,
+   "selection_eligible": true,
+   "selection_reason": "eligible",
+   "selection_version": "fp-v0.4",
+   "side": "Carolina Panthers",
+   "sport": "nfl",
+   "t24_capture": "nfl_20261129T193721Z.json",
+   "t24_hours_before_kickoff": 29.63,
+   "tier": "slate"
+  }
+ ],
+ "generated_utc": "2026-12-05T19:37:28Z",
+ "n_covered": 1,
+ "n_eligible_at_decision": 0,
+ "n_excluded": 20,
+ "n_newly_committed": 0,
+ "no_market": [
+  {
+   "matchup": "KC @ LA",
+   "reason": "no T-24 capture yet (nearest is 77.6h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "DET @ ATL",
+   "reason": "no T-24 capture yet (nearest is 142.4h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "JAX @ CHI",
+   "reason": "no T-24 capture yet (nearest is 142.4h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "CIN @ CLE",
+   "reason": "no T-24 capture yet (nearest is 142.4h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "MIA @ DEN",
+   "reason": "no T-24 capture yet (nearest is 142.4h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "GB @ NO",
+   "reason": "no T-24 capture yet (nearest is 142.4h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "LAC @ TB",
+   "reason": "no T-24 capture yet (nearest is 142.4h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "SF @ NYG",
+   "reason": "no T-24 capture yet (nearest is 142.4h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "WAS @ TEN",
+   "reason": "no T-24 capture yet (nearest is 142.4h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "PHI @ ARI",
+   "reason": "no T-24 capture yet (nearest is 145.5h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "BUF @ NE",
+   "reason": "no T-24 capture yet (nearest is 145.8h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "CAR @ MIN",
+   "reason": "no T-24 capture yet (nearest is 145.8h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "HOU @ PIT",
+   "reason": "no T-24 capture yet (nearest is 149.7h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "Northern Illinois Huskies @ San Jose State Spartans",
+   "reason": "no T-24 capture yet (nearest is 94.4h before kickoff)",
+   "sport": "ncaaf"
+  },
+  {
+   "matchup": "Louisiana Tech Bulldogs @ Georgia Southern Eagles",
+   "reason": "no T-24 capture yet (nearest is 145.4h before kickoff)",
+   "sport": "ncaaf"
+  },
+  {
+   "matchup": "San Diego State Aztecs @ Boise State Broncos",
+   "reason": "no T-24 capture yet (nearest is 146.4h before kickoff)",
+   "sport": "ncaaf"
+  },
+  {
+   "matchup": "Texas Tech Red Raiders @ Utah Utes",
+   "reason": "no T-24 capture yet (nearest is 146.4h before kickoff)",
+   "sport": "ncaaf"
+  },
+  {
+   "matchup": "Wake Forest Demon Deacons @ Miami Hurricanes",
+   "reason": "no T-24 capture yet (nearest is 162.4h before kickoff)",
+   "sport": "ncaaf"
+  },
+  {
+   "matchup": "Toledo Rockets @ Buffalo Bulls",
+   "reason": "no T-24 capture yet (nearest is 162.4h before kickoff)",
+   "sport": "ncaaf"
+  },
+  {
+   "matchup": "Texas Longhorns @ Georgia Bulldogs",
+   "reason": "no T-24 capture yet (nearest is 166.4h before kickoff)",
+   "sport": "ncaaf"
+  }
+ ],
+ "premium": null,
+ "record_cohort": "fp-v0.4-market-observation-v1",
+ "research_authority": "research_only_no_selection_delivery_or_holdout",
+ "research_prereg_frozen_date": "2026-09-17",
+ "research_selection_rule": "fp-v0.4",
+ "research_version_id": "fp-v0.4-market-observation-v1",
+ "selection_version": "fp-v0.4",
+ "slate_week": "2026-12-01",
+ "sports": [
+  "nfl",
+  "ncaaf"
+ ],
+ "tier": "research",
+ "units": 0
+}

@@ -3418,7 +3418,7 @@
    "season_slug": "regular-season",
    "season_type": 2,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "total": null
   },
   "401873096": {
@@ -3456,7 +3456,7 @@
    "season_slug": "regular-season",
    "season_type": 2,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "total": null
   },
   "401873098": {
@@ -3475,7 +3475,7 @@
    "season_slug": "regular-season",
    "season_type": 2,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "total": null
   },
   "401873099": {
@@ -3494,7 +3494,7 @@
    "season_slug": "regular-season",
    "season_type": 2,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "total": null
   },
   "401873100": {
@@ -3513,7 +3513,7 @@
    "season_slug": "regular-season",
    "season_type": 2,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "total": null
   },
   "401873101": {
@@ -3532,7 +3532,7 @@
    "season_slug": "regular-season",
    "season_type": 2,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "total": null
   },
   "401873102": {
@@ -3551,7 +3551,7 @@
    "season_slug": "regular-season",
    "season_type": 2,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "total": null
   },
   "401873103": {
@@ -3642,6 +3642,25 @@
    "home_name": "Pittsburgh Steelers",
    "home_score": null,
    "kickoff_utc": "2026-12-07T01:20:00Z",
+   "margin": null,
+   "season_slug": "regular-season",
+   "season_type": 2,
+   "season_year": 2026,
+   "status": "STATUS_SCHEDULED",
+   "total": null
+  },
+  "401873108": {
+   "away": "DAL",
+   "away_abbr": "DAL",
+   "away_name": "Dallas Cowboys",
+   "away_score": null,
+   "espn_event_id": "401873108",
+   "final": false,
+   "home": "SEA",
+   "home_abbr": "SEA",
+   "home_name": "Seattle Seahawks",
+   "home_score": null,
+   "kickoff_utc": "2026-12-08T01:15:00Z",
    "margin": null,
    "season_slug": "regular-season",
    "season_type": 2,
@@ -4562,5 +4581,5 @@
    "total": 39
   }
  },
- "updated_utc": "2026-12-05T19:01:56Z"
+ "updated_utc": "2026-12-06T19:00:42Z"
 }

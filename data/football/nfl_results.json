@@ -3653,20 +3653,20 @@
    "away": "DAL",
    "away_abbr": "DAL",
    "away_name": "Dallas Cowboys",
-   "away_score": null,
+   "away_score": 10,
    "espn_event_id": "401873108",
-   "final": false,
+   "final": true,
    "home": "SEA",
    "home_abbr": "SEA",
    "home_name": "Seattle Seahawks",
-   "home_score": null,
+   "home_score": 36,
    "kickoff_utc": "2026-12-08T01:15:00Z",
-   "margin": null,
+   "margin": 26,
    "season_slug": "regular-season",
    "season_type": 2,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 46
   },
   "401873272": {
    "away": "DET",
@@ -4581,5 +4581,5 @@
    "total": 39
   }
  },
- "updated_utc": "2026-12-08T00:16:22Z"
+ "updated_utc": "2026-12-08T22:11:27Z"
 }

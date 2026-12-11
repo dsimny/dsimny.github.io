@@ -3684,7 +3684,7 @@
    "season_slug": "regular-season",
    "season_type": 2,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "total": null
   },
   "401873272": {
@@ -4600,5 +4600,5 @@
    "total": 39
   }
  },
- "updated_utc": "2026-12-10T01:15:08Z"
+ "updated_utc": "2026-12-11T04:05:53Z"
 }

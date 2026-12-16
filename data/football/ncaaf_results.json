@@ -17390,20 +17390,20 @@
    "away": "Kennesaw State Owls",
    "away_abbr": "KENN",
    "away_key": "kennesawstateowls",
-   "away_score": null,
+   "away_score": 23,
    "espn_event_id": "401874403",
-   "final": false,
+   "final": true,
    "home": "Tulsa Golden Hurricane",
    "home_abbr": "TLSA",
    "home_key": "tulsagoldenhurricane",
-   "home_score": null,
+   "home_score": 29,
    "kickoff_utc": "2026-12-15T22:30:00Z",
-   "margin": null,
+   "margin": 6,
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 52
   },
   "401874404": {
    "away": "Buffalo Bulls",
@@ -17421,7 +17421,7 @@
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "total": null
   },
   "401874405": {
@@ -18033,5 +18033,5 @@
    "total": null
   }
  },
- "updated_utc": "2026-12-15T08:13:11Z"
+ "updated_utc": "2026-12-16T04:55:24Z"
 }

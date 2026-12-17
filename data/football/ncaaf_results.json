@@ -18017,21 +18017,21 @@
    "away": "South Alabama Jaguars",
    "away_abbr": "USA",
    "away_key": "southalabamajaguars",
-   "away_score": null,
+   "away_score": 7,
    "espn_event_id": "401932016",
-   "final": false,
+   "final": true,
    "home": "Fresno State Bulldogs",
    "home_abbr": "FRES",
    "home_key": "fresnostatebulldogs",
-   "home_score": null,
+   "home_score": 38,
    "kickoff_utc": "2026-12-17T00:30:00Z",
-   "margin": null,
+   "margin": 31,
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 45
   }
  },
- "updated_utc": "2026-12-16T20:07:41Z"
+ "updated_utc": "2026-12-17T17:02:00Z"
 }

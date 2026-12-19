@@ -1,0 +1,112 @@
+{
+ "_note": "Layer 1 only. Every number here is measured from captured prices; none is modelled and none is predicted. Makes NO expectation claim - see docs/FOOTBALL_PIPELINE.md section 1. Zero units: football does not stake.",
+ "_research_note": "This is a research observation produced under 'fp-v0.4-market-observation-v1' (frozen 2026-09-17). It is not a recommendation, not part of the official football record, and may not be retroactively promoted into the official record. All observations are 0 units. See docs/FOOTBALL_RESEARCH_FP_V04_OBSERVATION.md for the full authority statement.",
+ "asof_utc": "2026-12-19T19:37:28Z",
+ "coverage_status": "manual review",
+ "decision_made": true,
+ "decision_moment_utc": "2026-12-19T19:00:00Z",
+ "excluded_share": 1.0,
+ "free": null,
+ "games": [],
+ "generated_utc": "2026-12-19T19:37:30Z",
+ "n_covered": 0,
+ "n_eligible_at_decision": 0,
+ "n_excluded": 16,
+ "n_newly_committed": 0,
+ "no_market": [
+  {
+   "matchup": "PIT @ JAX",
+   "reason": "no T-24 capture yet (nearest is 341.6h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "SF @ LAC",
+   "reason": "no T-24 capture yet (nearest is 413.6h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "SEA @ PHI",
+   "reason": "no T-24 capture yet (nearest is 458.4h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "CHI @ BUF",
+   "reason": "no T-24 capture yet (nearest is 461.7h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "ATL @ WAS",
+   "reason": "no T-24 capture yet (nearest is 478.4h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "BAL @ PIT",
+   "reason": "no T-24 capture yet (nearest is 478.4h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "CIN @ CAR",
+   "reason": "no T-24 capture yet (nearest is 478.4h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "CLE @ NYG",
+   "reason": "no T-24 capture yet (nearest is 478.4h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "MIA @ GB",
+   "reason": "no T-24 capture yet (nearest is 478.4h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "JAX @ HOU",
+   "reason": "no T-24 capture yet (nearest is 478.4h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "IND @ TEN",
+   "reason": "no T-24 capture yet (nearest is 478.4h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "NO @ TB",
+   "reason": "no T-24 capture yet (nearest is 478.4h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "NYJ @ ARI",
+   "reason": "no T-24 capture yet (nearest is 481.5h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "DAL @ LA",
+   "reason": "no T-24 capture yet (nearest is 481.8h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "DEN @ LV",
+   "reason": "no T-24 capture yet (nearest is 481.8h before kickoff)",
+   "sport": "nfl"
+  },
+  {
+   "matchup": "DET @ MIN",
+   "reason": "no T-24 capture yet (nearest is 485.7h before kickoff)",
+   "sport": "nfl"
+  }
+ ],
+ "premium": null,
+ "record_cohort": "fp-v0.4-market-observation-v1",
+ "research_authority": "research_only_no_selection_delivery_or_holdout",
+ "research_prereg_frozen_date": "2026-09-17",
+ "research_selection_rule": "fp-v0.4",
+ "research_version_id": "fp-v0.4-market-observation-v1",
+ "selection_version": "fp-v0.4",
+ "slate_week": "2026-12-15",
+ "sports": [
+  "nfl",
+  "ncaaf"
+ ],
+ "tier": "research",
+ "units": 0
+}

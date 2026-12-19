@@ -17143,20 +17143,20 @@
    "away": "Indiana Hoosiers",
    "away_abbr": "IU",
    "away_key": "indianahoosiers",
-   "away_score": null,
+   "away_score": 21,
    "espn_event_id": "401874295",
-   "final": false,
+   "final": true,
    "home": "BYU Cougars",
    "home_abbr": "BYU",
    "home_key": "byucougars",
-   "home_score": null,
+   "home_score": 31,
    "kickoff_utc": "2026-12-19T01:00:00Z",
-   "margin": null,
+   "margin": 10,
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 52
   },
   "401874296": {
    "away": "Iowa Hawkeyes",
@@ -17428,39 +17428,39 @@
    "away": "UConn Huskies",
    "away_abbr": "CONN",
    "away_key": "uconnhuskies",
-   "away_score": null,
+   "away_score": 42,
    "espn_event_id": "401874405",
-   "final": false,
+   "final": true,
    "home": "Florida Atlantic Owls",
    "home_abbr": "FAU",
    "home_key": "floridaatlanticowls",
-   "home_score": null,
+   "home_score": 17,
    "kickoff_utc": "2026-12-18T16:00:00Z",
-   "margin": null,
+   "margin": -25,
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 59
   },
   "401874406": {
    "away": "Cincinnati Bearcats",
    "away_abbr": "CIN",
    "away_key": "cincinnatibearcats",
-   "away_score": null,
+   "away_score": 27,
    "espn_event_id": "401874406",
-   "final": false,
+   "final": true,
    "home": "Alabama Crimson Tide",
    "home_abbr": "ALA",
    "home_key": "alabamacrimsontide",
-   "home_score": null,
+   "home_score": 37,
    "kickoff_utc": "2026-12-18T19:30:00Z",
-   "margin": null,
+   "margin": 10,
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 64
   },
   "401874407": {
    "away": "App State Mountaineers",
@@ -18033,5 +18033,5 @@
    "total": 45
   }
  },
- "updated_utc": "2026-12-18T16:35:32Z"
+ "updated_utc": "2026-12-19T15:40:06Z"
 }

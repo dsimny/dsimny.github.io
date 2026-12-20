@@ -17162,58 +17162,58 @@
    "away": "Iowa Hawkeyes",
    "away_abbr": "IOWA",
    "away_key": "iowahawkeyes",
-   "away_score": null,
+   "away_score": 25,
    "espn_event_id": "401874296",
-   "final": false,
+   "final": true,
    "home": "Tennessee Volunteers",
    "home_abbr": "TENN",
    "home_key": "tennesseevolunteers",
-   "home_score": null,
+   "home_score": 24,
    "kickoff_utc": "2026-12-19T17:00:00Z",
-   "margin": null,
+   "margin": -1,
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 49
   },
   "401874297": {
    "away": "Boise State Broncos",
    "away_abbr": "BOIS",
    "away_key": "boisestatebroncos",
-   "away_score": null,
+   "away_score": 18,
    "espn_event_id": "401874297",
-   "final": false,
+   "final": true,
    "home": "Texas Longhorns",
    "home_abbr": "TEX",
    "home_key": "texaslonghorns",
-   "home_score": null,
+   "home_score": 44,
    "kickoff_utc": "2026-12-19T20:30:00Z",
-   "margin": null,
+   "margin": 26,
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 62
   },
   "401874298": {
    "away": "Texas Tech Red Raiders",
    "away_abbr": "TTU",
    "away_key": "texastechredraiders",
-   "away_score": null,
+   "away_score": 33,
    "espn_event_id": "401874298",
-   "final": false,
+   "final": true,
    "home": "Miami Hurricanes",
    "home_abbr": "MIA",
    "home_key": "miamihurricanes",
-   "home_score": null,
+   "home_score": 35,
    "kickoff_utc": "2026-12-20T00:30:00Z",
-   "margin": null,
+   "margin": 2,
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 68
   },
   "401874299": {
    "away": "TBD",
@@ -18033,5 +18033,5 @@
    "total": 45
   }
  },
- "updated_utc": "2026-12-19T15:40:06Z"
+ "updated_utc": "2026-12-20T15:55:50Z"
 }

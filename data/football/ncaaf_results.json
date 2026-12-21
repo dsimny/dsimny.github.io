@@ -17466,20 +17466,20 @@
    "away": "App State Mountaineers",
    "away_abbr": "APP",
    "away_key": "appstatemountaineers",
-   "away_score": null,
+   "away_score": 45,
    "espn_event_id": "401874407",
-   "final": false,
+   "final": true,
    "home": "Middle Tennessee Blue Raiders",
    "home_abbr": "MTSU",
    "home_key": "middletennesseeblueraiders",
-   "home_score": null,
+   "home_score": 10,
    "kickoff_utc": "2026-12-21T16:00:00Z",
-   "margin": null,
+   "margin": -35,
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 55
   },
   "401874408": {
    "away": "Western Michigan Broncos",
@@ -17497,7 +17497,7 @@
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "total": null
   },
   "401874409": {
@@ -18033,5 +18033,5 @@
    "total": 45
   }
  },
- "updated_utc": "2026-12-20T15:55:50Z"
+ "updated_utc": "2026-12-21T20:01:37Z"
 }

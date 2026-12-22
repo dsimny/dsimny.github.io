@@ -4242,20 +4242,20 @@
    "away": "NE",
    "away_abbr": "NE",
    "away_name": "New England Patriots",
-   "away_score": null,
+   "away_score": 23,
    "espn_event_id": "401873139",
-   "final": false,
+   "final": true,
    "home": "KC",
    "home_abbr": "KC",
    "home_name": "Kansas City Chiefs",
-   "home_score": null,
+   "home_score": 20,
    "kickoff_utc": "2026-12-22T01:15:00Z",
-   "margin": null,
+   "margin": -3,
    "season_slug": "regular-season",
    "season_type": 2,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 43
   },
   "401873272": {
    "away": "DET",
@@ -5170,5 +5170,5 @@
    "total": 39
   }
  },
- "updated_utc": "2026-12-21T20:01:38Z"
+ "updated_utc": "2026-12-22T17:49:29Z"
 }

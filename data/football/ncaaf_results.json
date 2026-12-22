@@ -17485,20 +17485,20 @@
    "away": "Western Michigan Broncos",
    "away_abbr": "WMU",
    "away_key": "westernmichiganbroncos",
-   "away_score": null,
+   "away_score": 17,
    "espn_event_id": "401874408",
-   "final": false,
+   "final": true,
    "home": "Texas State Bobcats",
    "home_abbr": "TXST",
    "home_key": "texasstatebobcats",
-   "home_score": null,
+   "home_score": 65,
    "kickoff_utc": "2026-12-21T19:30:00Z",
-   "margin": null,
+   "margin": 48,
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_IN_PROGRESS",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 82
   },
   "401874409": {
    "away": "Delaware Blue Hens",
@@ -18033,5 +18033,5 @@
    "total": 45
   }
  },
- "updated_utc": "2026-12-21T20:01:37Z"
+ "updated_utc": "2026-12-22T17:49:23Z"
 }

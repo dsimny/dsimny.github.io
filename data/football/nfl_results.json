@@ -4257,6 +4257,25 @@
    "status": "STATUS_FINAL",
    "total": 43
   },
+  "401873140": {
+   "away": "HOU",
+   "away_abbr": "HOU",
+   "away_name": "Houston Texans",
+   "away_score": null,
+   "espn_event_id": "401873140",
+   "final": false,
+   "home": "PHI",
+   "home_abbr": "PHI",
+   "home_name": "Philadelphia Eagles",
+   "home_score": null,
+   "kickoff_utc": "2026-12-25T01:15:00Z",
+   "margin": null,
+   "season_slug": "regular-season",
+   "season_type": 2,
+   "season_year": 2026,
+   "status": "STATUS_SCHEDULED",
+   "total": null
+  },
   "401873272": {
    "away": "DET",
    "away_abbr": "DET",
@@ -5170,5 +5189,5 @@
    "total": 39
   }
  },
- "updated_utc": "2026-12-22T17:49:29Z"
+ "updated_utc": "2026-12-23T17:42:36Z"
 }

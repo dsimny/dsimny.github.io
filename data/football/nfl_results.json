@@ -4276,6 +4276,63 @@
    "status": "STATUS_SCHEDULED",
    "total": null
   },
+  "401873141": {
+   "away": "GB",
+   "away_abbr": "GB",
+   "away_name": "Green Bay Packers",
+   "away_score": null,
+   "espn_event_id": "401873141",
+   "final": false,
+   "home": "CHI",
+   "home_abbr": "CHI",
+   "home_name": "Chicago Bears",
+   "home_score": null,
+   "kickoff_utc": "2026-12-25T18:00:00Z",
+   "margin": null,
+   "season_slug": "regular-season",
+   "season_type": 2,
+   "season_year": 2026,
+   "status": "STATUS_SCHEDULED",
+   "total": null
+  },
+  "401873142": {
+   "away": "BUF",
+   "away_abbr": "BUF",
+   "away_name": "Buffalo Bills",
+   "away_score": null,
+   "espn_event_id": "401873142",
+   "final": false,
+   "home": "DEN",
+   "home_abbr": "DEN",
+   "home_name": "Denver Broncos",
+   "home_score": null,
+   "kickoff_utc": "2026-12-25T21:30:00Z",
+   "margin": null,
+   "season_slug": "regular-season",
+   "season_type": 2,
+   "season_year": 2026,
+   "status": "STATUS_SCHEDULED",
+   "total": null
+  },
+  "401873143": {
+   "away": "LA",
+   "away_abbr": "LAR",
+   "away_name": "Los Angeles Rams",
+   "away_score": null,
+   "espn_event_id": "401873143",
+   "final": false,
+   "home": "SEA",
+   "home_abbr": "SEA",
+   "home_name": "Seattle Seahawks",
+   "home_score": null,
+   "kickoff_utc": "2026-12-26T01:15:00Z",
+   "margin": null,
+   "season_slug": "regular-season",
+   "season_type": 2,
+   "season_year": 2026,
+   "status": "STATUS_SCHEDULED",
+   "total": null
+  },
   "401873272": {
    "away": "DET",
    "away_abbr": "DET",
@@ -5189,5 +5246,5 @@
    "total": 39
   }
  },
- "updated_utc": "2026-12-23T17:42:36Z"
+ "updated_utc": "2026-12-24T17:30:55Z"
 }

@@ -17618,39 +17618,39 @@
    "away": "Wyoming Cowboys",
    "away_abbr": "WYO",
    "away_key": "wyomingcowboys",
-   "away_score": null,
+   "away_score": 34,
    "espn_event_id": "401874415",
-   "final": false,
+   "final": true,
    "home": "Tulane Green Wave",
    "home_abbr": "TULN",
    "home_key": "tulanegreenwave",
-   "home_score": null,
+   "home_score": 26,
    "kickoff_utc": "2026-12-24T19:30:00Z",
-   "margin": null,
+   "margin": -8,
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 60
   },
   "401874416": {
    "away": "San Diego State Aztecs",
    "away_abbr": "SDSU",
    "away_key": "sandiegostateaztecs",
-   "away_score": null,
+   "away_score": 25,
    "espn_event_id": "401874416",
-   "final": false,
+   "final": true,
    "home": "UNLV Rebels",
    "home_abbr": "UNLV",
    "home_key": "unlvrebels",
-   "home_score": null,
+   "home_score": 47,
    "kickoff_utc": "2026-12-25T00:00:00Z",
-   "margin": null,
+   "margin": 22,
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 72
   },
   "401874417": {
    "away": "Virginia Cavaliers",
@@ -18033,5 +18033,5 @@
    "total": 45
   }
  },
- "updated_utc": "2026-12-24T17:30:53Z"
+ "updated_utc": "2026-12-25T17:28:41Z"
 }

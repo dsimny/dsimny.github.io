@@ -4261,20 +4261,20 @@
    "away": "HOU",
    "away_abbr": "HOU",
    "away_name": "Houston Texans",
-   "away_score": null,
+   "away_score": 17,
    "espn_event_id": "401873140",
-   "final": false,
+   "final": true,
    "home": "PHI",
    "home_abbr": "PHI",
    "home_name": "Philadelphia Eagles",
-   "home_score": null,
+   "home_score": 13,
    "kickoff_utc": "2026-12-25T01:15:00Z",
-   "margin": null,
+   "margin": -4,
    "season_slug": "regular-season",
    "season_type": 2,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 30
   },
   "401873141": {
    "away": "GB",
@@ -4326,6 +4326,44 @@
    "home_name": "Seattle Seahawks",
    "home_score": null,
    "kickoff_utc": "2026-12-26T01:15:00Z",
+   "margin": null,
+   "season_slug": "regular-season",
+   "season_type": 2,
+   "season_year": 2026,
+   "status": "STATUS_SCHEDULED",
+   "total": null
+  },
+  "401873145": {
+   "away": "CIN",
+   "away_abbr": "CIN",
+   "away_name": "Cincinnati Bengals",
+   "away_score": null,
+   "espn_event_id": "401873145",
+   "final": false,
+   "home": "IND",
+   "home_abbr": "IND",
+   "home_name": "Indianapolis Colts",
+   "home_score": null,
+   "kickoff_utc": "2026-12-26T21:30:00Z",
+   "margin": null,
+   "season_slug": "regular-season",
+   "season_type": 2,
+   "season_year": 2026,
+   "status": "STATUS_SCHEDULED",
+   "total": null
+  },
+  "401873147": {
+   "away": "WAS",
+   "away_abbr": "WSH",
+   "away_name": "Washington Commanders",
+   "away_score": null,
+   "espn_event_id": "401873147",
+   "final": false,
+   "home": "MIN",
+   "home_abbr": "MIN",
+   "home_name": "Minnesota Vikings",
+   "home_score": null,
+   "kickoff_utc": "2026-12-27T01:00:00Z",
    "margin": null,
    "season_slug": "regular-season",
    "season_type": 2,
@@ -5246,5 +5284,5 @@
    "total": 39
   }
  },
- "updated_utc": "2026-12-24T17:30:55Z"
+ "updated_utc": "2026-12-25T17:28:47Z"
 }

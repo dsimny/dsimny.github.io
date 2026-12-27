@@ -4356,20 +4356,20 @@
    "away": "CIN",
    "away_abbr": "CIN",
    "away_name": "Cincinnati Bengals",
-   "away_score": null,
+   "away_score": 41,
    "espn_event_id": "401873145",
-   "final": false,
+   "final": true,
    "home": "IND",
    "home_abbr": "IND",
    "home_name": "Indianapolis Colts",
-   "home_score": null,
+   "home_score": 23,
    "kickoff_utc": "2026-12-26T21:30:00Z",
-   "margin": null,
+   "margin": -18,
    "season_slug": "regular-season",
    "season_type": 2,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 64
   },
   "401873146": {
    "away": "TB",
@@ -4394,20 +4394,20 @@
    "away": "WAS",
    "away_abbr": "WSH",
    "away_name": "Washington Commanders",
-   "away_score": null,
+   "away_score": 17,
    "espn_event_id": "401873147",
-   "final": false,
+   "final": true,
    "home": "MIN",
    "home_abbr": "MIN",
    "home_name": "Minnesota Vikings",
-   "home_score": null,
+   "home_score": 10,
    "kickoff_utc": "2026-12-27T01:00:00Z",
-   "margin": null,
+   "margin": -7,
    "season_slug": "regular-season",
    "season_type": 2,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 27
   },
   "401873148": {
    "away": "ARI",
@@ -4535,6 +4535,25 @@
    "home_name": "Dallas Cowboys",
    "home_score": null,
    "kickoff_utc": "2026-12-28T01:20:00Z",
+   "margin": null,
+   "season_slug": "regular-season",
+   "season_type": 2,
+   "season_year": 2026,
+   "status": "STATUS_SCHEDULED",
+   "total": null
+  },
+  "401873155": {
+   "away": "NYG",
+   "away_abbr": "NYG",
+   "away_name": "New York Giants",
+   "away_score": null,
+   "espn_event_id": "401873155",
+   "final": false,
+   "home": "DET",
+   "home_abbr": "DET",
+   "home_name": "Detroit Lions",
+   "home_score": null,
+   "kickoff_utc": "2026-12-29T01:15:00Z",
    "margin": null,
    "season_slug": "regular-season",
    "season_type": 2,
@@ -5455,5 +5474,5 @@
    "total": 39
   }
  },
- "updated_utc": "2026-12-26T16:45:09Z"
+ "updated_utc": "2026-12-27T17:15:14Z"
 }

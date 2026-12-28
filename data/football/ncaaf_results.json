@@ -17763,7 +17763,7 @@
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_HALFTIME",
    "total": null
   },
   "401874424": {
@@ -18033,5 +18033,5 @@
    "total": 45
   }
  },
- "updated_utc": "2026-12-27T17:15:12Z"
+ "updated_utc": "2026-12-28T21:19:33Z"
 }

@@ -17216,9 +17216,9 @@
    "total": 68
   },
   "401874299": {
-   "away": "TBD",
-   "away_abbr": "TBD",
-   "away_key": "tbd",
+   "away": "Miami Hurricanes",
+   "away_abbr": "MIA",
+   "away_key": "miamihurricanes",
    "away_score": null,
    "espn_event_id": "401874299",
    "final": false,
@@ -17751,20 +17751,20 @@
    "away": "Army Black Knights",
    "away_abbr": "ARMY",
    "away_key": "armyblackknights",
-   "away_score": null,
+   "away_score": 34,
    "espn_event_id": "401874423",
-   "final": false,
+   "final": true,
    "home": "Virginia Tech Hokies",
    "home_abbr": "VT",
    "home_key": "virginiatechhokies",
-   "home_score": null,
+   "home_score": 18,
    "kickoff_utc": "2026-12-28T19:00:00Z",
-   "margin": null,
+   "margin": -16,
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_HALFTIME",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 52
   },
   "401874424": {
    "away": "East Carolina Pirates",
@@ -17979,20 +17979,20 @@
    "away": "Duke Blue Devils",
    "away_abbr": "DUKE",
    "away_key": "dukebluedevils",
-   "away_score": null,
+   "away_score": 14,
    "espn_event_id": "401915453",
-   "final": false,
+   "final": true,
    "home": "Arizona Wildcats",
    "home_abbr": "ARIZ",
    "home_key": "arizonawildcats",
-   "home_score": null,
+   "home_score": 24,
    "kickoff_utc": "2026-12-28T22:00:00Z",
-   "margin": null,
+   "margin": 10,
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 38
   },
   "401923399": {
    "away": "Ohio Bobcats",
@@ -18033,5 +18033,5 @@
    "total": 45
   }
  },
- "updated_utc": "2026-12-28T21:19:33Z"
+ "updated_utc": "2026-12-29T18:29:03Z"
 }

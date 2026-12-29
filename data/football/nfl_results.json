@@ -4546,20 +4546,20 @@
    "away": "NYG",
    "away_abbr": "NYG",
    "away_name": "New York Giants",
-   "away_score": null,
+   "away_score": 10,
    "espn_event_id": "401873155",
-   "final": false,
+   "final": true,
    "home": "DET",
    "home_abbr": "DET",
    "home_name": "Detroit Lions",
-   "home_score": null,
+   "home_score": 17,
    "kickoff_utc": "2026-12-29T01:15:00Z",
-   "margin": null,
+   "margin": 7,
    "season_slug": "regular-season",
    "season_type": 2,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 27
   },
   "401873272": {
    "away": "DET",
@@ -5474,5 +5474,5 @@
    "total": 39
   }
  },
- "updated_utc": "2026-12-28T21:19:35Z"
+ "updated_utc": "2026-12-29T18:29:05Z"
 }

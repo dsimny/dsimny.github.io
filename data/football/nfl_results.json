@@ -4561,6 +4561,25 @@
    "status": "STATUS_FINAL",
    "total": 27
   },
+  "401873156": {
+   "away": "BAL",
+   "away_abbr": "BAL",
+   "away_name": "Baltimore Ravens",
+   "away_score": null,
+   "espn_event_id": "401873156",
+   "final": false,
+   "home": "CIN",
+   "home_abbr": "CIN",
+   "home_name": "Cincinnati Bengals",
+   "home_score": null,
+   "kickoff_utc": "2027-01-01T01:15:00Z",
+   "margin": null,
+   "season_slug": "regular-season",
+   "season_type": 2,
+   "season_year": 2026,
+   "status": "STATUS_SCHEDULED",
+   "total": null
+  },
   "401873272": {
    "away": "DET",
    "away_abbr": "DET",
@@ -5474,5 +5493,5 @@
    "total": 39
   }
  },
- "updated_utc": "2026-12-29T18:29:05Z"
+ "updated_utc": "2026-12-30T18:13:30Z"
 }

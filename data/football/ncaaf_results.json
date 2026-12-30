@@ -17770,58 +17770,58 @@
    "away": "East Carolina Pirates",
    "away_abbr": "ECU",
    "away_key": "eastcarolinapirates",
-   "away_score": null,
+   "away_score": 27,
    "espn_event_id": "401874424",
-   "final": false,
+   "final": true,
    "home": "South Carolina Gamecocks",
    "home_abbr": "SC",
    "home_key": "southcarolinagamecocks",
-   "home_score": null,
+   "home_score": 35,
    "kickoff_utc": "2026-12-29T19:00:00Z",
-   "margin": null,
+   "margin": 8,
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 62
   },
   "401874425": {
    "away": "Oklahoma State Cowboys",
    "away_abbr": "OKST",
    "away_key": "oklahomastatecowboys",
-   "away_score": null,
+   "away_score": 44,
    "espn_event_id": "401874425",
-   "final": false,
+   "final": true,
    "home": "Clemson Tigers",
    "home_abbr": "CLEM",
    "home_key": "clemsontigers",
-   "home_score": null,
+   "home_score": 21,
    "kickoff_utc": "2026-12-29T22:30:00Z",
-   "margin": null,
+   "margin": -23,
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 65
   },
   "401874426": {
    "away": "Houston Cougars",
    "away_abbr": "HOU",
    "away_key": "houstoncougars",
-   "away_score": null,
+   "away_score": 16,
    "espn_event_id": "401874426",
-   "final": false,
+   "final": true,
    "home": "Oregon Ducks",
    "home_abbr": "ORE",
    "home_key": "oregonducks",
-   "home_score": null,
+   "home_score": 38,
    "kickoff_utc": "2026-12-30T02:00:00Z",
-   "margin": null,
+   "margin": 22,
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 54
   },
   "401874427": {
    "away": "Louisville Cardinals",
@@ -17839,7 +17839,7 @@
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "total": null
   },
   "401874428": {
@@ -18033,5 +18033,5 @@
    "total": 45
   }
  },
- "updated_utc": "2026-12-29T18:29:03Z"
+ "updated_utc": "2026-12-30T18:13:29Z"
 }

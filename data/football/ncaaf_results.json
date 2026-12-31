@@ -17219,20 +17219,20 @@
    "away": "Miami Hurricanes",
    "away_abbr": "MIA",
    "away_key": "miamihurricanes",
-   "away_score": null,
+   "away_score": 18,
    "espn_event_id": "401874299",
-   "final": false,
+   "final": true,
    "home": "Utah Utes",
    "home_abbr": "UTAH",
    "home_key": "utahutes",
-   "home_score": null,
+   "home_score": 35,
    "kickoff_utc": "2026-12-31T00:30:00Z",
-   "margin": null,
+   "margin": 17,
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 53
   },
   "401874300": {
    "away": "TBD",
@@ -17273,9 +17273,9 @@
    "total": null
   },
   "401874320": {
-   "away": "TBD",
-   "away_abbr": "TBD",
-   "away_key": "tbd",
+   "away": "Iowa Hawkeyes",
+   "away_abbr": "IOWA",
+   "away_key": "iowahawkeyes",
    "away_score": null,
    "espn_event_id": "401874320",
    "final": false,
@@ -17292,9 +17292,9 @@
    "total": null
   },
   "401874321": {
-   "away": "TBD",
-   "away_abbr": "TBD",
-   "away_key": "tbd",
+   "away": "Texas Longhorns",
+   "away_abbr": "TEX",
+   "away_key": "texaslonghorns",
    "away_score": null,
    "espn_event_id": "401874321",
    "final": false,
@@ -17330,9 +17330,9 @@
    "total": null
   },
   "401874342": {
-   "away": "TBD",
-   "away_abbr": "TBD",
-   "away_key": "tbd",
+   "away": "BYU Cougars",
+   "away_abbr": "BYU",
+   "away_key": "byucougars",
    "away_score": null,
    "espn_event_id": "401874342",
    "final": false,
@@ -17827,39 +17827,39 @@
    "away": "Louisville Cardinals",
    "away_abbr": "LOU",
    "away_key": "louisvillecardinals",
-   "away_score": null,
+   "away_score": 17,
    "espn_event_id": "401874427",
-   "final": false,
+   "final": true,
    "home": "Auburn Tigers",
    "home_abbr": "AUB",
    "home_key": "auburntigers",
-   "home_score": null,
+   "home_score": 61,
    "kickoff_utc": "2026-12-30T16:30:00Z",
-   "margin": null,
+   "margin": 44,
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_IN_PROGRESS",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 78
   },
   "401874428": {
    "away": "Penn State Nittany Lions",
    "away_abbr": "PSU",
    "away_key": "pennstatenittanylions",
-   "away_score": null,
+   "away_score": 27,
    "espn_event_id": "401874428",
-   "final": false,
+   "final": true,
    "home": "Kentucky Wildcats",
    "home_abbr": "UK",
    "home_key": "kentuckywildcats",
-   "home_score": null,
+   "home_score": 20,
    "kickoff_utc": "2026-12-30T20:00:00Z",
-   "margin": null,
+   "margin": -7,
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 47
   },
   "401874429": {
    "away": "Florida Gators",
@@ -18033,5 +18033,5 @@
    "total": 45
   }
  },
- "updated_utc": "2026-12-30T18:13:29Z"
+ "updated_utc": "2026-12-31T18:22:11Z"
 }

@@ -17276,20 +17276,20 @@
    "away": "Iowa Hawkeyes",
    "away_abbr": "IOWA",
    "away_key": "iowahawkeyes",
-   "away_score": null,
+   "away_score": 21,
    "espn_event_id": "401874320",
-   "final": false,
+   "final": true,
    "home": "Notre Dame Fighting Irish",
    "home_abbr": "ND",
    "home_key": "notredamefightingirish",
-   "home_score": null,
+   "home_score": 34,
    "kickoff_utc": "2027-01-01T17:00:00Z",
-   "margin": null,
+   "margin": 13,
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_IN_PROGRESS",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 55
   },
   "401874321": {
    "away": "Texas Longhorns",
@@ -17302,7 +17302,7 @@
    "home_abbr": "WAKE",
    "home_key": "wakeforestdemondeacons",
    "home_score": null,
-   "kickoff_utc": "2027-01-02T01:00:00Z",
+   "kickoff_utc": "2027-01-02T21:00:00Z",
    "margin": null,
    "season_slug": "post-season",
    "season_type": 3,
@@ -17333,20 +17333,20 @@
    "away": "BYU Cougars",
    "away_abbr": "BYU",
    "away_key": "byucougars",
-   "away_score": null,
+   "away_score": 15,
    "espn_event_id": "401874342",
-   "final": false,
+   "final": true,
    "home": "Georgia Bulldogs",
    "home_abbr": "UGA",
    "home_key": "georgiabulldogs",
-   "home_score": null,
+   "home_score": 31,
    "kickoff_utc": "2027-01-01T21:00:00Z",
-   "margin": null,
+   "margin": 16,
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
-   "total": null
+   "status": "STATUS_FINAL",
+   "total": 46
   },
   "401874395": {
    "away": "Iowa State Cyclones",
@@ -17359,7 +17359,7 @@
    "home_abbr": "LSU",
    "home_key": "lsutigers",
    "home_score": null,
-   "kickoff_utc": "2027-01-03T00:30:00Z",
+   "kickoff_utc": "2027-01-03T00:50:00Z",
    "margin": null,
    "season_slug": "post-season",
    "season_type": 3,
@@ -17934,7 +17934,7 @@
    "season_slug": "post-season",
    "season_type": 3,
    "season_year": 2026,
-   "status": "STATUS_SCHEDULED",
+   "status": "STATUS_IN_PROGRESS",
    "total": null
   },
   "401874433": {
@@ -17948,7 +17948,7 @@
    "home_abbr": "LT",
    "home_key": "louisianatechbulldogs",
    "home_score": null,
-   "kickoff_utc": "2027-01-02T20:30:00Z",
+   "kickoff_utc": "2027-01-02T21:00:00Z",
    "margin": null,
    "season_slug": "post-season",
    "season_type": 3,
@@ -18033,5 +18033,5 @@
    "total": 45
   }
  },
- "updated_utc": "2027-01-01T18:41:32Z"
+ "updated_utc": "2027-01-02T17:14:27Z"
 }
